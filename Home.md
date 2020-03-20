@@ -1,4 +1,3 @@
 Welcome to the Mango wiki!
 
-### Configuration:
-- [Systemd service]()
+- [Additional Configuration](https://github.com/hkalexling/Mango/wiki/Configuration)
