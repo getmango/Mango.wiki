@@ -1,3 +1,4 @@
 Welcome to the Mango wiki!
 
-- [Upgrade Guide]()
+### Configuration:
+- [Systemd service]()
