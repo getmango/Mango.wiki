@@ -1,6 +1,8 @@
 ### Systemd Service
 
-You can use the following script to run Mango as a systemd service
+You can follow the steps below to run Mango as a systemd service
+
+1. Create a file named `mango.service` at `/etc/systemd/user` with the following content
 
 ```systemd
 [Unit]
@@ -17,3 +19,5 @@ ExecStart=/usr/local/bin/mango
 WantedBy=default.target
 ```
 
+2. Enable the service by running `systemctl --user enable mango.service`.
+3. Now you can start Mango using `systemctl --user start mango`.
