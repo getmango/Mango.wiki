@@ -9,4 +9,4 @@ General workflow
 5. When you are done, submit a PR to merge it to **the `dev` branch** in the main repository. Your code will be reviewed and we may ask you to make further changes
 6. The `dev` branch will be merged to the `master` branch when we are making a new release
 
-If you need help, feel free to reach out to us in [gitter](https://gitter.im/mango-cr/mango). Happy hacking!
+If you need help, feel free to reach out to us on [gitter](https://gitter.im/mango-cr/mango). Happy hacking!
