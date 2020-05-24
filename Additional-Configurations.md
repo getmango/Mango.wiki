@@ -25,9 +25,7 @@ WantedBy=default.target
 
 ### MangaDex Rename Rules
 
-You can customize the naming rules of manga and chapters downloaded from MangaDex using the `chapter_rename_rule` and `manga_rename_rule` fields in the `mangadex` config section.
-
-#### Terminologies
+You can customize the naming rules of manga and chapters downloaded from MangaDex using the `chapter_rename_rule` and `manga_rename_rule` fields in the `mangadex` config section. Here we explain the terminologies.
 
 **Variables**: keywords that can be used in the renaming rules.
 
