@@ -23,6 +23,16 @@ WantedBy=default.target
 3. Enable the service by running `systemctl --user enable mango.service`.
 4. Now you can start Mango using `systemctl --user start mango`.
 
+### Base URL
+
+You should customize the `base_url` setting in the config file if you wish to serve Mango under a base URL. For example, if you want to access Mango at domain.tdl/mango, set `base_url` to `/mango` and configure your web server accordingly. If you are using Nginx, you can use
+
+```yaml
+location /mango/ {
+    proxy_pass http://localhost:9000/;
+}
+```
+
 ### MangaDex Rename Rules
 
 You can customize the naming rules of manga and chapters downloaded from MangaDex using the `chapter_rename_rule` and `manga_rename_rule` fields in the `mangadex` config section. Here we explain the terminologies.
