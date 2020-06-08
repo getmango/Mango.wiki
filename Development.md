@@ -1,6 +1,10 @@
 First of all, thank you for your interest in contributing to Mango! To make sure your PR can be reviewed and merged smoothly, please read the following development guideline.
 
-General workflow
+#### Branches
+
+The `master` branch contains source code for the latest stable release. In will only be updated when making new releases. The `dev` branch is where the development is actually happening. It contains new features and bug-fixes to be released in the next version.
+
+#### General Workflow
 
 1. Fork this repository to your own account
 2. Create a new branch from **the `dev` branch**. If you are developing a new feature, please name your branch `feature/your-new-feature`. If you are working on a bug fix, please name it `fix/your-bug-fix`
